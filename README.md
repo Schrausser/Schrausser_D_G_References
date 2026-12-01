@@ -7,6 +7,9 @@
 [orcid.org/0000-0002-4924-8280](https://orcid.org/0000-0002-4924-8280)
 
 
+[schrausser.wordpress.com](https://schrausser.wordpress.com)
+
+
 <br>
 
 ## Introduction to SPSS [Methodology]
